@@ -1,0 +1,22 @@
+{
+  "nombre": "Quimicatys",
+  "nombreLegal": "Química TyS",
+  "descripcionCorta": "Fábrica de productos de limpieza y distribuidora mayorista de artículos de limpieza y bazar en Zona Oeste del Gran Buenos Aires.",
+  "sitioUrl": "https://quimicatys.com",
+  "anioInicio": null,
+  "cantidadProductos": "+250",
+  "email": "quimicatysoficial@gmail.com",
+  "whatsapp": {
+    "numero": "5491168331833",
+    "mostrar": "11 6833-1833",
+    "mensaje": "Hola, quiero realizar una compra mayorista!"
+  },
+  "telefono": {
+    "e164": "+5491168331833",
+    "mostrar": "+54 9 11 6833-1833"
+  },
+  "redes": {
+    "instagram": "https://www.instagram.com/quimicatys/",
+    "facebook": "https://www.facebook.com/profile.php?id=61581950493943"
+  }
+}

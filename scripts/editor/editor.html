@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Editor Quimicatys</title>
+    <link rel="icon" href="/public/brand/logo-tys.png" />
+    <link rel="stylesheet" href="/editor.css" />
+  </head>
+  <body>
+    <header class="barra">
+      <div class="marca">
+        <img src="/public/brand/logo-tys.png" alt="" width="34" height="34" />
+        <div>
+          <strong>Editor Quimicatys</strong>
+          <span>Editá a la izquierda · mirá el resultado a la derecha</span>
+        </div>
+      </div>
+      <div class="barra-acciones">
+        <span id="estado" class="estado" data-estado="guardado">Todo guardado</span>
+        <button id="guardar" class="boton primario" type="button" disabled>Guardar cambios</button>
+      </div>
+    </header>
+
+    <div class="cuerpo">
+      <nav class="pestanas" aria-label="Secciones del editor">
+        <button type="button" data-pestana="textos" aria-current="page">Textos</button>
+        <button type="button" data-pestana="fotos">Fotos</button>
+        <button type="button" data-pestana="productos">Productos</button>
+        <button type="button" data-pestana="categorias">Categorías</button>
+        <button type="button" data-pestana="empresa">Empresa y locales</button>
+        <button type="button" data-pestana="estilo">Colores y tamaños</button>
+        <button type="button" data-pestana="publicar" class="pestana-publicar">Publicar</button>
+      </nav>
+
+      <main id="panel" class="panel" tabindex="-1">
+        <p class="cargando">Cargando el contenido…</p>
+      </main>
+
+      <section class="vista" aria-label="Vista previa del sitio">
+        <div class="vista-barra">
+          <label class="vista-pagina">
+            <span class="sr-only">Página</span>
+            <select id="vista-pagina"></select>
+          </label>
+          <div class="segmentado" role="group" aria-label="Tamaño de pantalla">
+            <button type="button" data-dispositivo="celular" aria-pressed="false">Celular</button>
+            <button type="button" data-dispositivo="escritorio" aria-pressed="true">Computadora</button>
+          </div>
+          <button id="vista-recargar" type="button" class="boton secundario chico">Recargar</button>
+          <a id="vista-abrir" class="boton texto chico" target="_blank" rel="noopener">Abrir en otra pestaña ↗</a>
+        </div>
+        <div class="vista-marco" data-dispositivo="escritorio">
+          <iframe id="vista" title="Vista previa del sitio"></iframe>
+          <div id="vista-error" class="vista-error" hidden>
+            <strong>La vista previa no responde</strong>
+            <p>Abrí el editor con el archivo <b>Abrir editor.bat</b> para que se inicie también la vista previa.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="aviso" class="aviso" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/editor.js"></script>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "general-rodriguez",
+    "nombre": "General Rodríguez",
+    "rol": "Casa central",
+    "direccion": "Ruta 24 1256",
+    "localidad": "General Rodríguez",
+    "codigoPostal": "B1748",
+    "provincia": "Buenos Aires",
+    "lat": -34.6051919,
+    "lng": -58.9061993,
+    "mapsUrl": "https://maps.app.goo.gl/WJ8xDTAmEGAiU9ny5",
+    "horarios": [
+      {
+        "dias": "Lunes a viernes",
+        "abre": "08:00",
+        "cierra": "17:00",
+        "diasSchema": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ]
+      },
+      {
+        "dias": "Sábados y feriados",
+        "abre": "08:00",
+        "cierra": "13:00",
+        "diasSchema": [
+          "Saturday",
+          "PublicHolidays"
+        ]
+      }
+    ],
+    "foto": "/subidas/0-foto-mu1zmqz1.jpg"
+  },
+  {
+    "slug": "merlo",
+    "nombre": "Merlo",
+    "rol": "Sucursal",
+    "direccion": "Azara 902",
+    "localidad": "Merlo",
+    "codigoPostal": "B1722",
+    "provincia": "Buenos Aires",
+    "lat": -34.6835656,
+    "lng": -58.7249074,
+    "mapsUrl": "https://maps.app.goo.gl/LUehui2NN8HVaTFn9",
+    "horarios": [
+      {
+        "dias": "Lunes a viernes",
+        "abre": "09:00",
+        "cierra": "18:00",
+        "diasSchema": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ]
+      },
+      {
+        "dias": "Sábados y feriados",
+        "abre": "09:00",
+        "cierra": "14:00",
+        "diasSchema": [
+          "Saturday",
+          "PublicHolidays"
+        ]
+      }
+    ],
+    "foto": "/locales/merlo.jpg"
+  }
+]

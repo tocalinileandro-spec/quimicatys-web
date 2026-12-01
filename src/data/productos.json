@@ -1,0 +1,4541 @@
+[
+  {
+    "id": "jabon-liquido-para-ropa-premium",
+    "slug": "jabon-liquido-para-ropa-premium",
+    "nombre": "Jabón líquido para ropa premium",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "lavado-de-ropa",
+    "descripcion": "Nuestra fórmula premium de jabón líquido para ropa, para lavarropas y lavado a mano.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": {
+      "etiqueta": "Colores",
+      "valores": [
+        "Azul",
+        "Verde"
+      ]
+    },
+    "imagen": "/productos/jabon-liquido-para-ropa-premium-mu7fqnl0.webp",
+    "color": "#2F6FD6",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": 2,
+    "orden": 1
+  },
+  {
+    "id": "jabon-liquido-para-ropa-regular",
+    "slug": "jabon-liquido-para-ropa-regular",
+    "nombre": "Jabón líquido para ropa regular",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "lavado-de-ropa",
+    "descripcion": "Jabón líquido para ropa de uso diario, con muy buena relación precio-rendimiento.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": {
+      "etiqueta": "Colores",
+      "valores": [
+        "Azul",
+        "Verde"
+      ]
+    },
+    "imagen": "/productos/jabon-liquido-para-ropa-regular-mu7fr9r5.webp",
+    "color": "#4F8FE0",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": "Disponible solo en General Rodríguez",
+    "destacado": null,
+    "orden": 2
+  },
+  {
+    "id": "suavizante",
+    "slug": "suavizante",
+    "nombre": "Suavizante",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "lavado-de-ropa",
+    "descripcion": "Suavizante para ropa de fabricación propia.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": {
+      "etiqueta": "Colores",
+      "valores": [
+        "Celeste",
+        "Violeta",
+        "Blanco"
+      ]
+    },
+    "imagen": "/productos/suavizante-mu7fxemh.webp",
+    "color": "#8ED3F4",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": 5,
+    "orden": 3
+  },
+  {
+    "id": "suavizante-triple-fragancia",
+    "slug": "suavizante-triple-fragancia",
+    "nombre": "Suavizante triple fragancia",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "lavado-de-ropa",
+    "descripcion": "Suavizante de perfume intenso y duradero.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": {
+      "etiqueta": "Color",
+      "valores": [
+        "Amarillo"
+      ]
+    },
+    "imagen": "/productos/suavizante-triple-fragancia-mu7fxpgz.webp",
+    "color": "#F2CF4A",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 4
+  },
+  {
+    "id": "perfumina-textil",
+    "slug": "perfumina-textil",
+    "nombre": "Perfumina textil",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "lavado-de-ropa",
+    "descripcion": "Perfume concentrado para ropa y ambientes: 1 litro rinde 4 litros.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": {
+      "etiqueta": "Fragancias",
+      "valores": [
+        "Vivere",
+        "Coniglio",
+        "Fresias",
+        "Lavadero",
+        "Etiqueta negra",
+        "Jazmín",
+        "Hawái"
+      ]
+    },
+    "imagen": "/productos/perfumina-textil-mu7fy07z.webp",
+    "color": "#B79BE0",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 5
+  },
+  {
+    "id": "quitamanchas",
+    "slug": "quitamanchas",
+    "nombre": "Quitamanchas",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "lavado-de-ropa",
+    "descripcion": "Quitamanchas líquido para el lavado de ropa.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/quitamanchas-mu7ga3en.webp",
+    "color": "#F4A3BC",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 6
+  },
+  {
+    "id": "percarbonato-de-sodio",
+    "slug": "percarbonato-de-sodio",
+    "nombre": "Percarbonato de sodio",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "lavado-de-ropa",
+    "descripcion": "Blanqueador en polvo a base de oxígeno activo.",
+    "presentacion": [
+      "Por kg"
+    ],
+    "variantes": null,
+    "imagen": "/productos/percarbonato-de-sodio-mu7gv2ao.webp",
+    "color": "#F3F6F8",
+    "envase": "pote",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 7
+  },
+  {
+    "id": "detergente",
+    "slug": "detergente",
+    "nombre": "Detergente",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Detergente para vajilla con fragancia a limón.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": {
+      "etiqueta": "Fragancia",
+      "valores": [
+        "Limón"
+      ]
+    },
+    "imagen": "/productos/detergente-mu7h2bvd.webp",
+    "color": "#E4D94F",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 8
+  },
+  {
+    "id": "lavandina",
+    "slug": "lavandina",
+    "nombre": "Lavandina",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Lavandina para desinfectar pisos, baños y cocinas.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/lavandina-mu7h8rh3.webp",
+    "color": "#EEF3EC",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 9
+  },
+  {
+    "id": "lavandina-en-gel",
+    "slug": "lavandina-en-gel",
+    "nombre": "Lavandina en gel",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Lavandina de consistencia gel que se adhiere a las superficies.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/lavandina-en-gel-mu7gejd6.webp",
+    "color": "#E3ECEF",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 10
+  },
+  {
+    "id": "cloro-puro",
+    "slug": "cloro-puro",
+    "nombre": "Cloro puro",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Cloro líquido puro para desinfección.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cloro-puro-mu7fynu6.webp",
+    "color": "#EEF5E2",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 11
+  },
+  {
+    "id": "desengrasante",
+    "slug": "desengrasante",
+    "nombre": "Desengrasante",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Desengrasante para cocinas, parrillas y superficies con grasa.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/desengrasante-mu7gequu.webp",
+    "color": "#F2A65A",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 12
+  },
+  {
+    "id": "limpiavidrios",
+    "slug": "limpiavidrios",
+    "nombre": "Limpiavidrios",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Limpiavidrios para vidrios, espejos y superficies brillantes.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/limpiavidrios-mu7g9tlm.webp",
+    "color": "#6FC3E8",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 13
+  },
+  {
+    "id": "limpiador-cremoso",
+    "slug": "limpiador-cremoso",
+    "nombre": "Limpiador cremoso",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Limpiador cremoso para superficies de cocina y baño.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/limpiador-cremoso-mu7gngma.webp",
+    "color": "#F1F1EE",
+    "envase": "botella",
+    "disponible": false,
+    "nota": null,
+    "destacado": null,
+    "orden": 14
+  },
+  {
+    "id": "alcohol",
+    "slug": "alcohol",
+    "nombre": "Alcohol",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Alcohol para limpieza y desinfección.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/alcohol-mu7gm9ch.webp",
+    "color": "#EAF5F9",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 15
+  },
+  {
+    "id": "jabon-liquido-para-manos",
+    "slug": "jabon-liquido-para-manos",
+    "nombre": "Jabón líquido para manos",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Jabón líquido para manos, ideal para dispensers.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": {
+      "etiqueta": "Fragancias",
+      "valores": [
+        "Espadol",
+        "Frutilla",
+        "Coco",
+        "Manzana"
+      ]
+    },
+    "imagen": "/productos/jabon-liquido-para-manos-mu7gkm1b.webp",
+    "color": "#F2A7C3",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 16
+  },
+  {
+    "id": "bicarbonato-de-sodio",
+    "slug": "bicarbonato-de-sodio",
+    "nombre": "Bicarbonato de sodio",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Bicarbonato de sodio para la limpieza del hogar.",
+    "presentacion": [
+      "Por kg"
+    ],
+    "variantes": null,
+    "imagen": "/productos/bicarbonato-de-sodio-mu7gxi7h.webp",
+    "color": "#F6F7F7",
+    "envase": "pote",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 17
+  },
+  {
+    "id": "derribante",
+    "slug": "derribante",
+    "nombre": "Derribante",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "limpieza-general",
+    "descripcion": "Insecticida concentrado: el frasco de 100 ml rinde de 5 a 8 litros.",
+    "presentacion": [
+      "Frasco de 100 ml"
+    ],
+    "variantes": null,
+    "imagen": "/productos/derribante-mu7gam29.webp",
+    "color": "#8BBF5A",
+    "envase": "frasco",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 18
+  },
+  {
+    "id": "concentrado-de-piso",
+    "slug": "concentrado-de-piso",
+    "nombre": "Concentrado de piso",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "pisos",
+    "descripcion": "Desodorante de pisos concentrado: 1 litro rinde 40 litros.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": {
+      "etiqueta": "Fragancias",
+      "valores": [
+        "Lavanda",
+        "Pino",
+        "Limón",
+        "Flores blancas",
+        "Lysoform",
+        "Coniglio",
+        "Echo",
+        "Cherry",
+        "Jazmín",
+        "Procenex",
+        "Marina",
+        "Citronella",
+        "Papaya",
+        "Arpege",
+        "Chicle",
+        "Bebé",
+        "Espadol"
+      ]
+    },
+    "imagen": "/productos/concentrado-de-piso-mu7hab8y.webp",
+    "color": "#9D7FD6",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 19
+  },
+  {
+    "id": "fluido-acaroina",
+    "slug": "fluido-acaroina",
+    "nombre": "Fluido acaroína",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "pisos",
+    "descripcion": "Desinfectante fluido de uso general: 1 litro rinde 20 litros.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fluido-acaroina-mu7h957s.webp",
+    "color": "#6B5540",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 20
+  },
+  {
+    "id": "cera-negra",
+    "slug": "cera-negra",
+    "nombre": "Cera negra",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "pisos",
+    "descripcion": "Cera líquida para pisos, color negro.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cera-negra-mu7g3zd8.webp",
+    "color": "#2E3236",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 21
+  },
+  {
+    "id": "cera-roja",
+    "slug": "cera-roja",
+    "nombre": "Cera roja",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "pisos",
+    "descripcion": "Cera líquida para pisos colorados.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cera-roja-mu7hk3f9.webp",
+    "color": "#B8322E",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 22
+  },
+  {
+    "id": "cera-incolora",
+    "slug": "cera-incolora",
+    "nombre": "Cera incolora",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "pisos",
+    "descripcion": "Cera líquida incolora para todo tipo de pisos.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cera-incolora-mu7hi9hc.webp",
+    "color": "#EAE4D2",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 23
+  },
+  {
+    "id": "silicona",
+    "slug": "silicona",
+    "nombre": "Silicona",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "automotor",
+    "descripcion": "Silicona líquida para renovar plásticos, tableros y cubiertas.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/silicona-mu7hggbk.webp",
+    "color": "#E6EAEC",
+    "envase": "botella",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 24
+  },
+  {
+    "id": "shampoo-siliconado",
+    "slug": "shampoo-siliconado",
+    "nombre": "Shampoo siliconado",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "automotor",
+    "descripcion": "Shampoo con silicona para el lavado de autos.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/shampoo-siliconado-mu7hf9bj.webp",
+    "color": "#F4C542",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 25
+  },
+  {
+    "id": "limpiamotor",
+    "slug": "limpiamotor",
+    "nombre": "Limpiamotor",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "automotor",
+    "descripcion": "Desengrasante para la limpieza de motores.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/limpiamotor-mu7hewmg.webp",
+    "color": "#6A767E",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 26
+  },
+  {
+    "id": "clarificante",
+    "slug": "clarificante",
+    "nombre": "Clarificante",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "piletas",
+    "descripcion": "Clarificante para piletas: devuelve la transparencia al agua.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/clarificante-mu7hpkio.webp",
+    "color": "#86D2E8",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 27
+  },
+  {
+    "id": "alguicida",
+    "slug": "alguicida",
+    "nombre": "Alguicida",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "piletas",
+    "descripcion": "Alguicida para piletas que previene y elimina algas.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/alguicida-mu7hq8hd.webp",
+    "color": "#3FA7C9",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 28
+  },
+  {
+    "id": "acido-regulador-de-ph",
+    "slug": "acido-regulador-de-ph",
+    "nombre": "Ácido regulador de pH",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "piletas",
+    "descripcion": "Regulador de pH para el agua de la pileta.",
+    "presentacion": [
+      "A granel por litro"
+    ],
+    "variantes": null,
+    "imagen": "/productos/acido-regulador-de-ph-mu7hegtx.webp",
+    "color": "#E86A5C",
+    "envase": "bidon",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 29
+  },
+  {
+    "id": "pastillas-de-cloro-200-g",
+    "slug": "pastillas-de-cloro-200-g",
+    "nombre": "Pastillas de cloro 200 g",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "piletas",
+    "descripcion": "Pastillas de cloro de 200 g para piletas.",
+    "presentacion": [
+      "Por kg"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pastillas-de-cloro-200-g-mu7hdomh.webp",
+    "color": "#F3F6F8",
+    "envase": "pote",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 30
+  },
+  {
+    "id": "pastillas-de-cloro-50-g",
+    "slug": "pastillas-de-cloro-50-g",
+    "nombre": "Pastillas de cloro 50 g",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "piletas",
+    "descripcion": "Pastillas de cloro de 50 g para piletas.",
+    "presentacion": [
+      "Por kg"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pastillas-de-cloro-50-g-mu7hde2i.webp",
+    "color": "#F3F6F8",
+    "envase": "pote",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 31
+  },
+  {
+    "id": "cloro-granulado-rapido",
+    "slug": "cloro-granulado-rapido",
+    "nombre": "Cloro granulado rápido",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "piletas",
+    "descripcion": "Cloro granulado de disolución rápida para piletas.",
+    "presentacion": [
+      "Por kg"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cloro-granulado-rapido-mu7hd3gb.webp",
+    "color": "#F3F6F8",
+    "envase": "pote",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 32
+  },
+  {
+    "id": "cloro-granulado-lento",
+    "slug": "cloro-granulado-lento",
+    "nombre": "Cloro granulado lento",
+    "categoria": "liquidos-de-limpieza",
+    "subcategoria": "piletas",
+    "descripcion": "Cloro granulado de disolución lenta para piletas.",
+    "presentacion": [
+      "Por kg"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cloro-granulado-lento-mu7hcqj8.webp",
+    "color": "#F3F6F8",
+    "envase": "pote",
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 33
+  },
+  {
+    "id": "escobillon-atenas",
+    "slug": "escobillon-atenas",
+    "nombre": "Escobillón Atenas",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-atenas.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 34
+  },
+  {
+    "id": "escobillon-zonda",
+    "slug": "escobillon-zonda",
+    "nombre": "Escobillón Zonda",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-zonda.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": 1,
+    "orden": 35
+  },
+  {
+    "id": "escobillon-bali",
+    "slug": "escobillon-bali",
+    "nombre": "Escobillón Bali",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-bali.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 36
+  },
+  {
+    "id": "escobillon-petra",
+    "slug": "escobillon-petra",
+    "nombre": "Escobillón Petra",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-petra.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 37
+  },
+  {
+    "id": "escobillon-orion",
+    "slug": "escobillon-orion",
+    "nombre": "Escobillón Orion",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-orion.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 38
+  },
+  {
+    "id": "escobillon-apolo",
+    "slug": "escobillon-apolo",
+    "nombre": "Escobillón Apolo",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-apolo.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 39
+  },
+  {
+    "id": "escobillon-dallas",
+    "slug": "escobillon-dallas",
+    "nombre": "Escobillón Dallas",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-dallas.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 40
+  },
+  {
+    "id": "escobillon-coral",
+    "slug": "escobillon-coral",
+    "nombre": "Escobillón Coral",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-coral.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 41
+  },
+  {
+    "id": "escobillon-glaciar",
+    "slug": "escobillon-glaciar",
+    "nombre": "Escobillón Glaciar",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-glaciar.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 42
+  },
+  {
+    "id": "escobillon-4h",
+    "slug": "escobillon-4h",
+    "nombre": "Escobillón 4H",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-4h.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 43
+  },
+  {
+    "id": "escobillon-gal-das",
+    "slug": "escobillon-gal-das",
+    "nombre": "Escobillón Gal-Das",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-gal-das.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 44
+  },
+  {
+    "id": "escobillon-gumer",
+    "slug": "escobillon-gumer",
+    "nombre": "Escobillón Gumer",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-gumer.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 45
+  },
+  {
+    "id": "escobillon-martin",
+    "slug": "escobillon-martin",
+    "nombre": "Escobillón Martin",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-martin.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 46
+  },
+  {
+    "id": "escobillon-super-juliana",
+    "slug": "escobillon-super-juliana",
+    "nombre": "Escobillón Super Juliana",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-super-juliana.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 47
+  },
+  {
+    "id": "escobillon-andrea",
+    "slug": "escobillon-andrea",
+    "nombre": "Escobillón Andrea",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-andrea.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 48
+  },
+  {
+    "id": "escobillon-facundo",
+    "slug": "escobillon-facundo",
+    "nombre": "Escobillón Facundo",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-facundo.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 49
+  },
+  {
+    "id": "escobillon-vilor",
+    "slug": "escobillon-vilor",
+    "nombre": "Escobillón Vilor",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-vilor.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 50
+  },
+  {
+    "id": "escobillon-recto-sina",
+    "slug": "escobillon-recto-sina",
+    "nombre": "Escobillón Recto SINA",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-recto-sina.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 51
+  },
+  {
+    "id": "escobillon-argentina-sina",
+    "slug": "escobillon-argentina-sina",
+    "nombre": "Escobillón Argentina SINA",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-argentina-sina.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 52
+  },
+  {
+    "id": "escobillon-onix-sina",
+    "slug": "escobillon-onix-sina",
+    "nombre": "Escobillón Onix SINA",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-onix-sina.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 53
+  },
+  {
+    "id": "escobillon-topacio-sina",
+    "slug": "escobillon-topacio-sina",
+    "nombre": "Escobillón Topacio SINA",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillones",
+    "descripcion": "Escobillón de cerdas plásticas para barrido de pisos interiores.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobillon-topacio-sina.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 54
+  },
+  {
+    "id": "cepillo-lava-auto-bk",
+    "slug": "cepillo-lava-auto-bk",
+    "nombre": "Cepillo lava auto BK",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo para el lavado de vehículos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-lava-auto-bk.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 55
+  },
+  {
+    "id": "cepillo-lava-camion-bk",
+    "slug": "cepillo-lava-camion-bk",
+    "nombre": "Cepillo lava camión BK",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo para el lavado de vehículos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-lava-camion-bk.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 56
+  },
+  {
+    "id": "cepillo-de-piso-bk",
+    "slug": "cepillo-de-piso-bk",
+    "nombre": "Cepillo de piso BK",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo de cerdas firmes para fregar pisos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-de-piso-bk.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 57
+  },
+  {
+    "id": "cepillo-planchita-bk",
+    "slug": "cepillo-planchita-bk",
+    "nombre": "Cepillo planchita BK",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo tipo planchita para ropa, calzado y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-planchita-bk.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 58
+  },
+  {
+    "id": "cepillo-planchita-super-bk",
+    "slug": "cepillo-planchita-super-bk",
+    "nombre": "Cepillo planchita super BK",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo tipo planchita para ropa, calzado y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-planchita-super-bk.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 59
+  },
+  {
+    "id": "cepillo-lava-espalda",
+    "slug": "cepillo-lava-espalda",
+    "nombre": "Cepillo lava espalda",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo de mango largo para la higiene personal.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-lava-espalda.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 60
+  },
+  {
+    "id": "cepillo-de-unas-x-2",
+    "slug": "cepillo-de-unas-x-2",
+    "nombre": "Cepillo de uñas x 2",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo de uñas, pack de 2 unidades.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-de-unas-x-2.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 61
+  },
+  {
+    "id": "cepillo-planchita-lg",
+    "slug": "cepillo-planchita-lg",
+    "nombre": "Cepillo planchita LG",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo tipo planchita para ropa, calzado y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-planchita-lg.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 62
+  },
+  {
+    "id": "cepillo-anatomico-lg",
+    "slug": "cepillo-anatomico-lg",
+    "nombre": "Cepillo anatómico LG",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo de mano multiuso para la limpieza del hogar.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-anatomico-lg.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 63
+  },
+  {
+    "id": "cepillo-maxi",
+    "slug": "cepillo-maxi",
+    "nombre": "Cepillo Maxi",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo de mano multiuso para la limpieza del hogar.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-maxi.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 64
+  },
+  {
+    "id": "cepillo-calzado",
+    "slug": "cepillo-calzado",
+    "nombre": "Cepillo calzado",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo para la limpieza de calzado.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-calzado.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 65
+  },
+  {
+    "id": "cepillo-multiuso-lg",
+    "slug": "cepillo-multiuso-lg",
+    "nombre": "Cepillo multiuso LG",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo de mano multiuso para la limpieza del hogar.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-multiuso-lg.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 66
+  },
+  {
+    "id": "cepillo-de-mano-para-ropa-asapractic",
+    "slug": "cepillo-de-mano-para-ropa-asapractic",
+    "nombre": "Cepillo de mano para ropa Asapractic",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cepillos",
+    "descripcion": "Cepillo de mano para el lavado de ropa.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-de-mano-para-ropa-asapractic.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 67
+  },
+  {
+    "id": "escobilla-sanitaria-con-base-eco",
+    "slug": "escobilla-sanitaria-con-base-eco",
+    "nombre": "Escobilla sanitaria con base eco",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillas-sanitarias",
+    "descripcion": "Escobilla para inodoro con base.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobilla-sanitaria-con-base-eco.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 68
+  },
+  {
+    "id": "cepillo-sanitario-asapractic",
+    "slug": "cepillo-sanitario-asapractic",
+    "nombre": "Cepillo sanitario Asapractic",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillas-sanitarias",
+    "descripcion": "Cepillo para la limpieza de inodoros.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-sanitario-asapractic.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 69
+  },
+  {
+    "id": "escobilla-sanitaria-con-base-asapractic",
+    "slug": "escobilla-sanitaria-con-base-asapractic",
+    "nombre": "Escobilla sanitaria con base Asapractic",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillas-sanitarias",
+    "descripcion": "Escobilla para inodoro con base.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobilla-sanitaria-con-base-asapractic.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 70
+  },
+  {
+    "id": "cepillo-sanitario-lg",
+    "slug": "cepillo-sanitario-lg",
+    "nombre": "Cepillo sanitario LG",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillas-sanitarias",
+    "descripcion": "Cepillo para la limpieza de inodoros.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cepillo-sanitario-lg.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 71
+  },
+  {
+    "id": "escobilla-para-bano-con-base-lg",
+    "slug": "escobilla-para-bano-con-base-lg",
+    "nombre": "Escobilla para baño con base LG",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "escobillas-sanitarias",
+    "descripcion": "Escobilla para inodoro con base.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escobilla-para-bano-con-base-lg.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 72
+  },
+  {
+    "id": "cabo-de-madera-1-30-m",
+    "slug": "cabo-de-madera-1-30-m",
+    "nombre": "Cabo de madera 1,30 m",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cabos-y-plumeros",
+    "descripcion": "Cabo de madera de 1,30 m para escobillones y secadores.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Pack x 72"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cabo-de-madera-1-30-m.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 73
+  },
+  {
+    "id": "plumero-de-techo-bk",
+    "slug": "plumero-de-techo-bk",
+    "nombre": "Plumero de techo BK",
+    "categoria": "escobillones-y-cepillos",
+    "subcategoria": "cabos-y-plumeros",
+    "descripcion": "Plumero de techo para quitar polvo y telarañas.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/plumero-de-techo-bk.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 74
+  },
+  {
+    "id": "secador-de-goma-negra",
+    "slug": "secador-de-goma-negra",
+    "nombre": "Secador de goma negra",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "secadores-y-mopas",
+    "descripcion": "Secador de piso con goma para baños, patios y cocinas.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": {
+      "etiqueta": "Medidas",
+      "valores": [
+        "30 cm",
+        "40 cm",
+        "50 cm"
+      ]
+    },
+    "imagen": "/productos/secador-de-goma-negra.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 75
+  },
+  {
+    "id": "secador-de-goma-roja",
+    "slug": "secador-de-goma-roja",
+    "nombre": "Secador de goma roja",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "secadores-y-mopas",
+    "descripcion": "Secador de piso con goma para baños, patios y cocinas.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": {
+      "etiqueta": "Medidas",
+      "valores": [
+        "30 cm",
+        "40 cm",
+        "50 cm",
+        "80 cm"
+      ]
+    },
+    "imagen": "/productos/secador-de-goma-roja.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 76
+  },
+  {
+    "id": "secador-doble-goma-premium-42-cm",
+    "slug": "secador-doble-goma-premium-42-cm",
+    "nombre": "Secador doble goma premium 42 cm",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "secadores-y-mopas",
+    "descripcion": "Secador de doble goma para un secado más parejo.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/secador-doble-goma-premium-42-cm.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 77
+  },
+  {
+    "id": "secador-doble-goma-clasico",
+    "slug": "secador-doble-goma-clasico",
+    "nombre": "Secador doble goma clásico",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "secadores-y-mopas",
+    "descripcion": "Secador de doble goma para un secado más parejo.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/secador-doble-goma-clasico.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 78
+  },
+  {
+    "id": "mopa-blanca",
+    "slug": "mopa-blanca",
+    "nombre": "Mopa blanca",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "secadores-y-mopas",
+    "descripcion": "Mopa para la limpieza de pisos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/mopa-blanca.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 79
+  },
+  {
+    "id": "sopapa-negra",
+    "slug": "sopapa-negra",
+    "nombre": "Sopapa negra",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "sopapas",
+    "descripcion": "Sopapa para destapar inodoros, piletas y desagües.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/sopapa-negra.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 80
+  },
+  {
+    "id": "sopapa-roja",
+    "slug": "sopapa-roja",
+    "nombre": "Sopapa roja",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "sopapas",
+    "descripcion": "Sopapa para destapar inodoros, piletas y desagües.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/sopapa-roja.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 81
+  },
+  {
+    "id": "sopapon-negro",
+    "slug": "sopapon-negro",
+    "nombre": "Sopapón negro",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "sopapas",
+    "descripcion": "Sopapa para destapar inodoros, piletas y desagües.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/sopapon-negro.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 82
+  },
+  {
+    "id": "sopapa-fuelle",
+    "slug": "sopapa-fuelle",
+    "nombre": "Sopapa fuelle",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "sopapas",
+    "descripcion": "Sopapa para destapar inodoros, piletas y desagües.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/sopapa-fuelle.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 83
+  },
+  {
+    "id": "cabo-de-sopapa",
+    "slug": "cabo-de-sopapa",
+    "nombre": "Cabo de sopapa",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "sopapas",
+    "descripcion": "Cabo de repuesto para sopapa.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cabo-de-sopapa.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 84
+  },
+  {
+    "id": "limpiavidrio-aquasplash-lg-max",
+    "slug": "limpiavidrio-aquasplash-lg-max",
+    "nombre": "Limpiavidrio Aquasplash LG Max",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "limpiavidrios",
+    "descripcion": "Limpiavidrios con goma para vidrios, espejos y cerámicos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/limpiavidrio-aquasplash-lg-max.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 85
+  },
+  {
+    "id": "limpiavidrio-piragua",
+    "slug": "limpiavidrio-piragua",
+    "nombre": "Limpiavidrio Piragua",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "limpiavidrios",
+    "descripcion": "Limpiavidrios con goma para vidrios, espejos y cerámicos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": {
+      "etiqueta": "Tamaños",
+      "valores": [
+        "Chico",
+        "Grande"
+      ]
+    },
+    "imagen": "/productos/limpiavidrio-piragua.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 86
+  },
+  {
+    "id": "limpiavidrio-modoplast",
+    "slug": "limpiavidrio-modoplast",
+    "nombre": "Limpiavidrio Modoplast",
+    "categoria": "secadores-sopapas-y-limpiavidrios",
+    "subcategoria": "limpiavidrios",
+    "descripcion": "Limpiavidrios con goma para vidrios, espejos y cerámicos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 18"
+    ],
+    "variantes": null,
+    "imagen": "/productos/limpiavidrio-modoplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 87
+  },
+  {
+    "id": "trapo-de-piso-max-eco",
+    "slug": "trapo-de-piso-max-eco",
+    "nombre": "Trapo de piso Max eco",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "trapos-de-piso",
+    "descripcion": "Trapo de piso para la limpieza diaria.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/trapo-de-piso-max-eco.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 88
+  },
+  {
+    "id": "trapo-de-piso-julieta",
+    "slug": "trapo-de-piso-julieta",
+    "nombre": "Trapo de piso Julieta",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "trapos-de-piso",
+    "descripcion": "Trapo de piso para la limpieza diaria.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/trapo-de-piso-julieta.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": 6,
+    "orden": 89
+  },
+  {
+    "id": "trapo-de-piso-rayado",
+    "slug": "trapo-de-piso-rayado",
+    "nombre": "Trapo de piso Rayado",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "trapos-de-piso",
+    "descripcion": "Trapo de piso para la limpieza diaria.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/trapo-de-piso-rayado.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 90
+  },
+  {
+    "id": "trapo-de-piso-blanco-nido",
+    "slug": "trapo-de-piso-blanco-nido",
+    "nombre": "Trapo de piso blanco nido",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "trapos-de-piso",
+    "descripcion": "Trapo de piso para la limpieza diaria.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/trapo-de-piso-blanco-nido.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 91
+  },
+  {
+    "id": "trapo-de-piso-consorcio",
+    "slug": "trapo-de-piso-consorcio",
+    "nombre": "Trapo de piso consorcio",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "trapos-de-piso",
+    "descripcion": "Trapo de piso para la limpieza diaria.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/trapo-de-piso-consorcio.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 92
+  },
+  {
+    "id": "trapo-de-piso-amarillo",
+    "slug": "trapo-de-piso-amarillo",
+    "nombre": "Trapo de piso amarillo",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "trapos-de-piso",
+    "descripcion": "Trapo de piso para la limpieza diaria.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/trapo-de-piso-amarillo.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 93
+  },
+  {
+    "id": "rejilla-pabilo-liviana",
+    "slug": "rejilla-pabilo-liviana",
+    "nombre": "Rejilla pabilo liviana",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "rejillas",
+    "descripcion": "Rejilla absorbente para cocina y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/rejilla-pabilo-liviana.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 94
+  },
+  {
+    "id": "rejilla-pabilo-doble",
+    "slug": "rejilla-pabilo-doble",
+    "nombre": "Rejilla pabilo doble",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "rejillas",
+    "descripcion": "Rejilla absorbente para cocina y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/rejilla-pabilo-doble.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 95
+  },
+  {
+    "id": "rejilla-americana",
+    "slug": "rejilla-americana",
+    "nombre": "Rejilla americana",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "rejillas",
+    "descripcion": "Rejilla absorbente para cocina y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/rejilla-americana.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 96
+  },
+  {
+    "id": "rejilla-esponja",
+    "slug": "rejilla-esponja",
+    "nombre": "Rejilla esponja",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "rejillas",
+    "descripcion": "Rejilla absorbente para cocina y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/rejilla-esponja.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 97
+  },
+  {
+    "id": "rejilla-multiuso",
+    "slug": "rejilla-multiuso",
+    "nombre": "Rejilla multiuso",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "rejillas",
+    "descripcion": "Rejilla absorbente para cocina y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/rejilla-multiuso.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 98
+  },
+  {
+    "id": "rejilla-de-auto-liviana",
+    "slug": "rejilla-de-auto-liviana",
+    "nombre": "Rejilla de auto liviana",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "rejillas",
+    "descripcion": "Rejilla para el lavado y secado de vehículos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/rejilla-de-auto-liviana.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 99
+  },
+  {
+    "id": "rejilla-de-auto-pesada",
+    "slug": "rejilla-de-auto-pesada",
+    "nombre": "Rejilla de auto pesada",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "rejillas",
+    "descripcion": "Rejilla para el lavado y secado de vehículos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/rejilla-de-auto-pesada.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 100
+  },
+  {
+    "id": "pano-de-microfibra-37-5-x-40-cm",
+    "slug": "pano-de-microfibra-37-5-x-40-cm",
+    "nombre": "Paño de microfibra 37,5 x 40 cm",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "panos-y-repasadores",
+    "descripcion": "Paño de microfibra de 37,5 x 40 cm que no deja pelusa.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pano-de-microfibra-37-5-x-40-cm.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 101
+  },
+  {
+    "id": "repasador",
+    "slug": "repasador",
+    "nombre": "Repasador",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "panos-y-repasadores",
+    "descripcion": "Repasador de cocina.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/repasador.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 102
+  },
+  {
+    "id": "repasador-guarda-francesa",
+    "slug": "repasador-guarda-francesa",
+    "nombre": "Repasador guarda francesa",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "panos-y-repasadores",
+    "descripcion": "Repasador de cocina.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/repasador-guarda-francesa.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 103
+  },
+  {
+    "id": "pano-amarillo-premium",
+    "slug": "pano-amarillo-premium",
+    "nombre": "Paño amarillo premium",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "panos-y-repasadores",
+    "descripcion": "Paño amarillo multiuso para la limpieza del hogar.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 125",
+      "Bulto x 250"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pano-amarillo-premium.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 104
+  },
+  {
+    "id": "pano-amarillo-eco",
+    "slug": "pano-amarillo-eco",
+    "nombre": "Paño amarillo eco",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "panos-y-repasadores",
+    "descripcion": "Paño amarillo multiuso para la limpieza del hogar.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 125",
+      "Bulto x 250"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pano-amarillo-eco.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 105
+  },
+  {
+    "id": "franela",
+    "slug": "franela",
+    "nombre": "Franela",
+    "categoria": "trapos-rejillas-y-panos",
+    "subcategoria": "panos-y-repasadores",
+    "descripcion": "Franela para lustrar y quitar el polvo.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 60",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/franela.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 106
+  },
+  {
+    "id": "esponja-multiuso-tradicional-flexol",
+    "slug": "esponja-multiuso-tradicional-flexol",
+    "nombre": "Esponja multiuso tradicional Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 72",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-multiuso-tradicional-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 107
+  },
+  {
+    "id": "esponja-salvaunas-flexol",
+    "slug": "esponja-salvaunas-flexol",
+    "nombre": "Esponja salvauñas Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja con fibra abrasiva y protección para las uñas.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 72",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-salvaunas-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 108
+  },
+  {
+    "id": "esponja-multiuso-delgada-flexol",
+    "slug": "esponja-multiuso-delgada-flexol",
+    "nombre": "Esponja multiuso delgada Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 72",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-multiuso-delgada-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 109
+  },
+  {
+    "id": "esponja-salvaunas-eco-flexol",
+    "slug": "esponja-salvaunas-eco-flexol",
+    "nombre": "Esponja salvauñas eco Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja con fibra abrasiva y protección para las uñas.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 72",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-salvaunas-eco-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 110
+  },
+  {
+    "id": "esponja-lisa-eco-flexol",
+    "slug": "esponja-lisa-eco-flexol",
+    "nombre": "Esponja lisa eco Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 72",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-lisa-eco-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 111
+  },
+  {
+    "id": "esponja-azul-flexol",
+    "slug": "esponja-azul-flexol",
+    "nombre": "Esponja azul Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 72",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-azul-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 112
+  },
+  {
+    "id": "esponja-azul-salvaunas-flexol",
+    "slug": "esponja-azul-salvaunas-flexol",
+    "nombre": "Esponja azul salvauñas Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja con fibra abrasiva y protección para las uñas.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 72",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-azul-salvaunas-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 113
+  },
+  {
+    "id": "esponja-gris-salvaunas-flexol",
+    "slug": "esponja-gris-salvaunas-flexol",
+    "nombre": "Esponja gris salvauñas Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja con fibra abrasiva y protección para las uñas.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 48",
+      "Bulto x 144"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-gris-salvaunas-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 114
+  },
+  {
+    "id": "esponja-rosa-fuerte-salvaunas-flexol",
+    "slug": "esponja-rosa-fuerte-salvaunas-flexol",
+    "nombre": "Esponja rosa fuerte salvauñas Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja con fibra abrasiva y protección para las uñas.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 48",
+      "Bulto x 144"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-rosa-fuerte-salvaunas-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 115
+  },
+  {
+    "id": "esponja-lava-auto-flexol",
+    "slug": "esponja-lava-auto-flexol",
+    "nombre": "Esponja lava auto Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja de gran tamaño para el lavado de autos.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Bulto x 72"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-lava-auto-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 116
+  },
+  {
+    "id": "esponja-plastica-cero-rayas-flexol",
+    "slug": "esponja-plastica-cero-rayas-flexol",
+    "nombre": "Esponja plástica cero rayas Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "esponjas-flexol",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 48",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-plastica-cero-rayas-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 117
+  },
+  {
+    "id": "pano-de-fibra-verde-flexol",
+    "slug": "pano-de-fibra-verde-flexol",
+    "nombre": "Paño de fibra verde Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Paño de fibra abrasiva para fregar.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 48",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pano-de-fibra-verde-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 118
+  },
+  {
+    "id": "esponja-de-acero-flexol",
+    "slug": "esponja-de-acero-flexol",
+    "nombre": "Esponja de acero Flexol",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja de acero para ollas y suciedad difícil.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 60",
+      "Bulto x 240"
+    ],
+    "variantes": {
+      "etiqueta": "Pesos",
+      "valores": [
+        "10 g",
+        "15 g",
+        "30 g"
+      ]
+    },
+    "imagen": "/productos/esponja-de-acero-flexol.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 119
+  },
+  {
+    "id": "lana-de-acero-flexol-40-g",
+    "slug": "lana-de-acero-flexol-40-g",
+    "nombre": "Lana de acero Flexol 40 g",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja de acero para ollas y suciedad difícil.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 48",
+      "Bulto x 240"
+    ],
+    "variantes": null,
+    "imagen": "/productos/lana-de-acero-flexol-40-g.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 120
+  },
+  {
+    "id": "esponja-multiuso-con-fibra-asapractic",
+    "slug": "esponja-multiuso-con-fibra-asapractic",
+    "nombre": "Esponja multiuso con fibra Asapractic",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-multiuso-con-fibra-asapractic.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 121
+  },
+  {
+    "id": "esponja-multiuso-go-max",
+    "slug": "esponja-multiuso-go-max",
+    "nombre": "Esponja multiuso Go! Max",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-multiuso-go-max.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 122
+  },
+  {
+    "id": "esponja-salvaunas-go",
+    "slug": "esponja-salvaunas-go",
+    "nombre": "Esponja salvauñas Go!",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja con fibra abrasiva y protección para las uñas.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-salvaunas-go.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 123
+  },
+  {
+    "id": "esponja-lisa-go",
+    "slug": "esponja-lisa-go",
+    "nombre": "Esponja lisa Go!",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-lisa-go.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 124
+  },
+  {
+    "id": "esponja-cuadrados-clasica-go",
+    "slug": "esponja-cuadrados-clasica-go",
+    "nombre": "Esponja cuadrados clásica Go!",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-cuadrados-clasica-go.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 125
+  },
+  {
+    "id": "esponja-anatomica",
+    "slug": "esponja-anatomica",
+    "nombre": "Esponja anatómica",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-anatomica.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 126
+  },
+  {
+    "id": "esponja-no-rayas",
+    "slug": "esponja-no-rayas",
+    "nombre": "Esponja No Rayas",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja para el lavado de vajilla y superficies.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-no-rayas.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 127
+  },
+  {
+    "id": "esponja-redonda-combinada-de-acero",
+    "slug": "esponja-redonda-combinada-de-acero",
+    "nombre": "Esponja redonda combinada de acero",
+    "categoria": "esponjas",
+    "subcategoria": "otras-esponjas-y-aceros",
+    "descripcion": "Esponja de acero para ollas y suciedad difícil.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/esponja-redonda-combinada-de-acero.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 128
+  },
+  {
+    "id": "balde-10-l",
+    "slug": "balde-10-l",
+    "nombre": "Balde 10 L",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Balde plástico resistente para uso diario.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/balde-10-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 129
+  },
+  {
+    "id": "balde-9-l-ecoline",
+    "slug": "balde-9-l-ecoline",
+    "nombre": "Balde 9 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Balde plástico resistente para uso diario.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/balde-9-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 130
+  },
+  {
+    "id": "balde-11-l-ecoline",
+    "slug": "balde-11-l-ecoline",
+    "nombre": "Balde 11 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Balde plástico resistente para uso diario.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/balde-11-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 131
+  },
+  {
+    "id": "balde-13-l-ecoline",
+    "slug": "balde-13-l-ecoline",
+    "nombre": "Balde 13 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Balde plástico resistente para uso diario.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/balde-13-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": 3,
+    "orden": 132
+  },
+  {
+    "id": "fuenton-14-l-ecoline",
+    "slug": "fuenton-14-l-ecoline",
+    "nombre": "Fuentón 14 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-14-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 133
+  },
+  {
+    "id": "fuenton-20-l-ecoline",
+    "slug": "fuenton-20-l-ecoline",
+    "nombre": "Fuentón 20 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-20-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 134
+  },
+  {
+    "id": "fuenton-30-l-ecoline",
+    "slug": "fuenton-30-l-ecoline",
+    "nombre": "Fuentón 30 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-30-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 135
+  },
+  {
+    "id": "fuenton-54-l-ecoline",
+    "slug": "fuenton-54-l-ecoline",
+    "nombre": "Fuentón 54 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-54-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 136
+  },
+  {
+    "id": "palangana-4-l-ecoline",
+    "slug": "palangana-4-l-ecoline",
+    "nombre": "Palangana 4 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Palangana plástica.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/palangana-4-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 137
+  },
+  {
+    "id": "palangana-6-l-ecoline",
+    "slug": "palangana-6-l-ecoline",
+    "nombre": "Palangana 6 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Palangana plástica.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/palangana-6-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 138
+  },
+  {
+    "id": "palangana-9-l-ecoline",
+    "slug": "palangana-9-l-ecoline",
+    "nombre": "Palangana 9 L Ecoline",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Palangana plástica.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/palangana-9-l-ecoline.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 139
+  },
+  {
+    "id": "balde-10-l-desesplast",
+    "slug": "balde-10-l-desesplast",
+    "nombre": "Balde 10 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Balde plástico resistente para uso diario.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/balde-10-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 140
+  },
+  {
+    "id": "balde-12-l-desesplast",
+    "slug": "balde-12-l-desesplast",
+    "nombre": "Balde 12 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Balde plástico resistente para uso diario.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/balde-12-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 141
+  },
+  {
+    "id": "fuenton-8-l-desesplast",
+    "slug": "fuenton-8-l-desesplast",
+    "nombre": "Fuentón 8 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-8-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 142
+  },
+  {
+    "id": "fuenton-10-l-desesplast",
+    "slug": "fuenton-10-l-desesplast",
+    "nombre": "Fuentón 10 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-10-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 143
+  },
+  {
+    "id": "fuenton-14-l-desesplast",
+    "slug": "fuenton-14-l-desesplast",
+    "nombre": "Fuentón 14 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-14-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 144
+  },
+  {
+    "id": "fuenton-17-l-desesplast",
+    "slug": "fuenton-17-l-desesplast",
+    "nombre": "Fuentón 17 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-17-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 145
+  },
+  {
+    "id": "fuenton-24-l-desesplast",
+    "slug": "fuenton-24-l-desesplast",
+    "nombre": "Fuentón 24 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-24-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 146
+  },
+  {
+    "id": "fuenton-30-l-desesplast",
+    "slug": "fuenton-30-l-desesplast",
+    "nombre": "Fuentón 30 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Fuentón plástico para lavado y usos generales.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/fuenton-30-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 147
+  },
+  {
+    "id": "palangana-4-l-desesplast",
+    "slug": "palangana-4-l-desesplast",
+    "nombre": "Palangana 4 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Palangana plástica.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/palangana-4-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 148
+  },
+  {
+    "id": "palangana-6-l-desesplast",
+    "slug": "palangana-6-l-desesplast",
+    "nombre": "Palangana 6 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Palangana plástica.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/palangana-6-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 149
+  },
+  {
+    "id": "palangana-9-l-desesplast",
+    "slug": "palangana-9-l-desesplast",
+    "nombre": "Palangana 9 L Desesplast",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Palangana plástica.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/palangana-9-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 150
+  },
+  {
+    "id": "balde-oval-con-escurridor-premium",
+    "slug": "balde-oval-con-escurridor-premium",
+    "nombre": "Balde oval con escurridor premium",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "baldes-y-fuentones",
+    "descripcion": "Balde oval con escurridor para trapo o mopa.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 6"
+    ],
+    "variantes": null,
+    "imagen": "/productos/balde-oval-con-escurridor-premium.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 151
+  },
+  {
+    "id": "tacho-de-residuos-5-l",
+    "slug": "tacho-de-residuos-5-l",
+    "nombre": "Tacho de residuos 5 L",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "tachos-y-cestos",
+    "descripcion": "Tacho de residuos plástico.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 36"
+    ],
+    "variantes": null,
+    "imagen": "/productos/tacho-de-residuos-5-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 152
+  },
+  {
+    "id": "tacho-de-residuos-12-l",
+    "slug": "tacho-de-residuos-12-l",
+    "nombre": "Tacho de residuos 12 L",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "tachos-y-cestos",
+    "descripcion": "Tacho de residuos plástico.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/tacho-de-residuos-12-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 153
+  },
+  {
+    "id": "canasto-tapa-alta-60-l",
+    "slug": "canasto-tapa-alta-60-l",
+    "nombre": "Canasto tapa alta 60 L",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "tachos-y-cestos",
+    "descripcion": "Cesto de residuos con tapa, 60 litros.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/canasto-tapa-alta-60-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 154
+  },
+  {
+    "id": "tacho-colores-8-l",
+    "slug": "tacho-colores-8-l",
+    "nombre": "Tacho Colores 8 L",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "tachos-y-cestos",
+    "descripcion": "Tacho de residuos plástico.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/tacho-colores-8-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 155
+  },
+  {
+    "id": "tacho-colores-vaiven-red-8-l",
+    "slug": "tacho-colores-vaiven-red-8-l",
+    "nombre": "Tacho Colores Vaivén red 8 L",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "tachos-y-cestos",
+    "descripcion": "Tacho de residuos plástico.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/tacho-colores-vaiven-red-8-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 156
+  },
+  {
+    "id": "tacho-colores-vaiven-red-12-l",
+    "slug": "tacho-colores-vaiven-red-12-l",
+    "nombre": "Tacho Colores Vaivén red 12 L",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "tachos-y-cestos",
+    "descripcion": "Tacho de residuos plástico.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/tacho-colores-vaiven-red-12-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 157
+  },
+  {
+    "id": "bolsas-de-residuos",
+    "slug": "bolsas-de-residuos",
+    "nombre": "Bolsas de residuos",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "bolsas-y-papel",
+    "descripcion": "Bolsas de residuos en cinco medidas.",
+    "presentacion": [
+      "Unidad",
+      "Bulto"
+    ],
+    "variantes": {
+      "etiqueta": "Medidas",
+      "valores": [
+        "45 x 60",
+        "50 x 70",
+        "60 x 90",
+        "80 x 110",
+        "90 x 120"
+      ]
+    },
+    "imagen": "/productos/bolsas-de-residuos.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 158
+  },
+  {
+    "id": "papel-higienico-cod-80-x-30-rollos",
+    "slug": "papel-higienico-cod-80-x-30-rollos",
+    "nombre": "Papel higiénico cód. 80 x 30 rollos",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "bolsas-y-papel",
+    "descripcion": "Bolsón de papel higiénico de 30 rollos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 10"
+    ],
+    "variantes": null,
+    "imagen": "/productos/papel-higienico-cod-80-x-30-rollos.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 159
+  },
+  {
+    "id": "papel-higienico-cod-30-x-30-rollos",
+    "slug": "papel-higienico-cod-30-x-30-rollos",
+    "nombre": "Papel higiénico cód. 30 x 30 rollos",
+    "categoria": "baldes-tachos-y-bolsas",
+    "subcategoria": "bolsas-y-papel",
+    "descripcion": "Bolsón de papel higiénico de 30 rollos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 10"
+    ],
+    "variantes": null,
+    "imagen": "/productos/papel-higienico-cod-30-x-30-rollos.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 160
+  },
+  {
+    "id": "pala-de-mano-eco",
+    "slug": "pala-de-mano-eco",
+    "nombre": "Pala de mano eco",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Pala de residuos de mano.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pala-de-mano-eco.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 161
+  },
+  {
+    "id": "pala-de-mano-con-goma",
+    "slug": "pala-de-mano-con-goma",
+    "nombre": "Pala de mano con goma",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Pala de mano con borde de goma para un barrido prolijo.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pala-de-mano-con-goma.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 162
+  },
+  {
+    "id": "pala-de-mano-x-modoplast",
+    "slug": "pala-de-mano-x-modoplast",
+    "nombre": "Pala de mano X Modoplast",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Pala de residuos de mano.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pala-de-mano-x-modoplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 163
+  },
+  {
+    "id": "pala-de-mano-shark-lg",
+    "slug": "pala-de-mano-shark-lg",
+    "nombre": "Pala de mano shark LG",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Pala de residuos de mano.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pala-de-mano-shark-lg.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 164
+  },
+  {
+    "id": "pala-de-mano-lg-clip",
+    "slug": "pala-de-mano-lg-clip",
+    "nombre": "Pala de mano LG clip",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Pala de residuos de mano.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pala-de-mano-lg-clip.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 165
+  },
+  {
+    "id": "pala-con-cabo-largo-eco",
+    "slug": "pala-con-cabo-largo-eco",
+    "nombre": "Pala con cabo largo eco",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Pala de residuos con cabo largo.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pala-con-cabo-largo-eco.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 166
+  },
+  {
+    "id": "pala-con-cabo-y-goma-eco",
+    "slug": "pala-con-cabo-y-goma-eco",
+    "nombre": "Pala con cabo y goma eco",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Pala de residuos con cabo largo y borde de goma.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pala-con-cabo-y-goma-eco.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 167
+  },
+  {
+    "id": "pala-black-con-cabo-modoplast",
+    "slug": "pala-black-con-cabo-modoplast",
+    "nombre": "Pala Black con cabo Modoplast",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Pala de residuos con cabo largo.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pala-black-con-cabo-modoplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 168
+  },
+  {
+    "id": "pala-black-con-cabo-y-goma-modoplast",
+    "slug": "pala-black-con-cabo-y-goma-modoplast",
+    "nombre": "Pala Black con cabo y goma Modoplast",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Pala de residuos con cabo largo y borde de goma.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pala-black-con-cabo-y-goma-modoplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 169
+  },
+  {
+    "id": "barrehojas-plastico-profesional-modoplast",
+    "slug": "barrehojas-plastico-profesional-modoplast",
+    "nombre": "Barrehojas plástico profesional Modoplast",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Barrehojas plástico para patios y jardines.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/barrehojas-plastico-profesional-modoplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 170
+  },
+  {
+    "id": "barrehojas-plastico",
+    "slug": "barrehojas-plastico",
+    "nombre": "Barrehojas plástico",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "palas-y-barrehojas",
+    "descripcion": "Barrehojas plástico para patios y jardines.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/barrehojas-plastico.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 171
+  },
+  {
+    "id": "embudo-n-8-make",
+    "slug": "embudo-n-8-make",
+    "nombre": "Embudo N.° 8 Make",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "embudos-y-medidores",
+    "descripcion": "Embudo plástico para trasvasar líquidos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/embudo-n-8-make.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 172
+  },
+  {
+    "id": "embudo-n-10-make",
+    "slug": "embudo-n-10-make",
+    "nombre": "Embudo N.° 10 Make",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "embudos-y-medidores",
+    "descripcion": "Embudo plástico para trasvasar líquidos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/embudo-n-10-make.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 173
+  },
+  {
+    "id": "embudo-n-15",
+    "slug": "embudo-n-15",
+    "nombre": "Embudo N.° 15",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "embudos-y-medidores",
+    "descripcion": "Embudo plástico para trasvasar líquidos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/embudo-n-15.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 174
+  },
+  {
+    "id": "embudo-n-17-make",
+    "slug": "embudo-n-17-make",
+    "nombre": "Embudo N.° 17 Make",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "embudos-y-medidores",
+    "descripcion": "Embudo plástico para trasvasar líquidos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/embudo-n-17-make.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 175
+  },
+  {
+    "id": "embudo-n-20-desesplast",
+    "slug": "embudo-n-20-desesplast",
+    "nombre": "Embudo N.° 20 Desesplast",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "embudos-y-medidores",
+    "descripcion": "Embudo plástico para trasvasar líquidos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/embudo-n-20-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 176
+  },
+  {
+    "id": "jarra-medidora-1-l-de-cocina",
+    "slug": "jarra-medidora-1-l-de-cocina",
+    "nombre": "Jarra medidora 1 L de cocina",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "embudos-y-medidores",
+    "descripcion": "Medidor graduado para fraccionar y dosificar.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/jarra-medidora-1-l-de-cocina.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 177
+  },
+  {
+    "id": "vaso-medidor-500-cc",
+    "slug": "vaso-medidor-500-cc",
+    "nombre": "Vaso medidor 500 cc",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "embudos-y-medidores",
+    "descripcion": "Medidor graduado para fraccionar y dosificar.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/vaso-medidor-500-cc.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 178
+  },
+  {
+    "id": "jarra-medidora-1-l-desesplast",
+    "slug": "jarra-medidora-1-l-desesplast",
+    "nombre": "Jarra medidora 1 L Desesplast",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "embudos-y-medidores",
+    "descripcion": "Medidor graduado para fraccionar y dosificar.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/jarra-medidora-1-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 179
+  },
+  {
+    "id": "jarra-medidora-1-5-l-desesplast",
+    "slug": "jarra-medidora-1-5-l-desesplast",
+    "nombre": "Jarra medidora 1,5 L Desesplast",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "embudos-y-medidores",
+    "descripcion": "Medidor graduado para fraccionar y dosificar.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/jarra-medidora-1-5-l-desesplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 180
+  },
+  {
+    "id": "broches-plasticos-x-12",
+    "slug": "broches-plasticos-x-12",
+    "nombre": "Broches plásticos x 12",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "varios",
+    "descripcion": "Broches para colgar la ropa, paquete de 12.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 120"
+    ],
+    "variantes": null,
+    "imagen": "/productos/broches-plasticos-x-12.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 181
+  },
+  {
+    "id": "broches-de-madera-x-12",
+    "slug": "broches-de-madera-x-12",
+    "nombre": "Broches de madera x 12",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "varios",
+    "descripcion": "Broches para colgar la ropa, paquete de 12.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 72"
+    ],
+    "variantes": null,
+    "imagen": "/productos/broches-de-madera-x-12.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 182
+  },
+  {
+    "id": "guante-de-goma-steff",
+    "slug": "guante-de-goma-steff",
+    "nombre": "Guante de goma Steff",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "varios",
+    "descripcion": "Guantes de goma para limpieza, talles S, M, L y XL.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 60"
+    ],
+    "variantes": null,
+    "imagen": "/productos/guante-de-goma-steff.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 183
+  },
+  {
+    "id": "guante-de-trabajo-moteado",
+    "slug": "guante-de-trabajo-moteado",
+    "nombre": "Guante de trabajo moteado",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "varios",
+    "descripcion": "Guante de trabajo moteado.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 10"
+    ],
+    "variantes": null,
+    "imagen": "/productos/guante-de-trabajo-moteado.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 184
+  },
+  {
+    "id": "antipolilla",
+    "slug": "antipolilla",
+    "nombre": "Antipolilla",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "varios",
+    "descripcion": "Antipolilla para placares y roperos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 72"
+    ],
+    "variantes": null,
+    "imagen": "/productos/antipolilla.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 185
+  },
+  {
+    "id": "palmeta-matamoscas",
+    "slug": "palmeta-matamoscas",
+    "nombre": "Palmeta matamoscas",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "varios",
+    "descripcion": "Palmeta matamoscas.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 72"
+    ],
+    "variantes": null,
+    "imagen": "/productos/palmeta-matamoscas.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 186
+  },
+  {
+    "id": "pasta-dental-colgate-triple-accion-180-g",
+    "slug": "pasta-dental-colgate-triple-accion-180-g",
+    "nombre": "Pasta dental Colgate Triple Acción 180 g",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "varios",
+    "descripcion": "Pasta dental Colgate de 180 g.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pasta-dental-colgate-triple-accion-180-g.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 187
+  },
+  {
+    "id": "pasta-dental-colgate-maxima-proteccion-180-g",
+    "slug": "pasta-dental-colgate-maxima-proteccion-180-g",
+    "nombre": "Pasta dental Colgate Máxima Protección 180 g",
+    "categoria": "palas-embudos-y-varios",
+    "subcategoria": "varios",
+    "descripcion": "Pasta dental Colgate de 180 g.",
+    "presentacion": [
+      "Unidad",
+      "Pack x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/pasta-dental-colgate-maxima-proteccion-180-g.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 188
+  },
+  {
+    "id": "hermetico-rectangular-bari-400-cc",
+    "slug": "hermetico-rectangular-bari-400-cc",
+    "nombre": "Hermético rectangular Bari 400 cc",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-rectangular-bari-400-cc.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 189
+  },
+  {
+    "id": "hermetico-rectangular-bari-1-1-l",
+    "slug": "hermetico-rectangular-bari-1-1-l",
+    "nombre": "Hermético rectangular Bari 1,1 L",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-rectangular-bari-1-1-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 190
+  },
+  {
+    "id": "hermetico-rectangular-bari-2-l",
+    "slug": "hermetico-rectangular-bari-2-l",
+    "nombre": "Hermético rectangular Bari 2 L",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-rectangular-bari-2-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 191
+  },
+  {
+    "id": "hermetico-rectangular-bari-3-5-l",
+    "slug": "hermetico-rectangular-bari-3-5-l",
+    "nombre": "Hermético rectangular Bari 3,5 L",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-rectangular-bari-3-5-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": 4,
+    "orden": 192
+  },
+  {
+    "id": "hermetico-bari-1380-cc",
+    "slug": "hermetico-bari-1380-cc",
+    "nombre": "Hermético Bari 1380 cc",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-bari-1380-cc.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 193
+  },
+  {
+    "id": "hermetico-2-l-chato",
+    "slug": "hermetico-2-l-chato",
+    "nombre": "Hermético 2 L chato",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-2-l-chato.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 194
+  },
+  {
+    "id": "hermetico-bari-3-5-l",
+    "slug": "hermetico-bari-3-5-l",
+    "nombre": "Hermético Bari 3,5 L",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-bari-3-5-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 195
+  },
+  {
+    "id": "hermetico-bari-630-cc",
+    "slug": "hermetico-bari-630-cc",
+    "nombre": "Hermético Bari 630 cc",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-bari-630-cc.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 196
+  },
+  {
+    "id": "hermetico-rectangular-new-clipper-1-3-l",
+    "slug": "hermetico-rectangular-new-clipper-1-3-l",
+    "nombre": "Hermético rectangular New Clipper 1,3 L",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-rectangular-new-clipper-1-3-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 197
+  },
+  {
+    "id": "hermetico-rectangular-new-clipper-2-l",
+    "slug": "hermetico-rectangular-new-clipper-2-l",
+    "nombre": "Hermético rectangular New Clipper 2 L",
+    "categoria": "bazar",
+    "subcategoria": "hermeticos",
+    "descripcion": "Recipiente hermético para guardar alimentos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/hermetico-rectangular-new-clipper-2-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 198
+  },
+  {
+    "id": "tabla-de-picar-21x31-5-cm",
+    "slug": "tabla-de-picar-21x31-5-cm",
+    "nombre": "Tabla de picar 21x31,5 cm",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Tabla de picar plástica.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/tabla-de-picar-21x31-5-cm.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 199
+  },
+  {
+    "id": "tabla-de-picar-25-5x40-5-cm",
+    "slug": "tabla-de-picar-25-5x40-5-cm",
+    "nombre": "Tabla de picar 25,5x40,5 cm",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Tabla de picar plástica.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/tabla-de-picar-25-5x40-5-cm.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 200
+  },
+  {
+    "id": "huevera",
+    "slug": "huevera",
+    "nombre": "Huevera",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Huevera plástica para heladera.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/huevera.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 201
+  },
+  {
+    "id": "escurridor-de-cubiertos",
+    "slug": "escurridor-de-cubiertos",
+    "nombre": "Escurridor de cubiertos",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Escurridor de cubiertos.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escurridor-de-cubiertos.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 202
+  },
+  {
+    "id": "ordenador-de-mesada",
+    "slug": "ordenador-de-mesada",
+    "nombre": "Ordenador de mesada",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Organizador de mesada para cocina.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/ordenador-de-mesada.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 203
+  },
+  {
+    "id": "porta-sachet-con-manija",
+    "slug": "porta-sachet-con-manija",
+    "nombre": "Porta sachet con manija",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Jarra porta sachet con manija.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/porta-sachet-con-manija.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 204
+  },
+  {
+    "id": "compotera-cuadrada",
+    "slug": "compotera-cuadrada",
+    "nombre": "Compotera cuadrada",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Recipiente plástico para servir.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 36"
+    ],
+    "variantes": null,
+    "imagen": "/productos/compotera-cuadrada.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 205
+  },
+  {
+    "id": "ensaladera-cuadrada",
+    "slug": "ensaladera-cuadrada",
+    "nombre": "Ensaladera cuadrada",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Recipiente plástico para servir.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/ensaladera-cuadrada.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 206
+  },
+  {
+    "id": "colador-cuadrado-350-cc",
+    "slug": "colador-cuadrado-350-cc",
+    "nombre": "Colador cuadrado 350 cc",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Colador plástico para verduras y pastas.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/colador-cuadrado-350-cc.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 207
+  },
+  {
+    "id": "escurridor-de-verduras-350-ml",
+    "slug": "escurridor-de-verduras-350-ml",
+    "nombre": "Escurridor de verduras 350 ml",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Colador plástico para verduras y pastas.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 12"
+    ],
+    "variantes": null,
+    "imagen": "/productos/escurridor-de-verduras-350-ml.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 208
+  },
+  {
+    "id": "mostacero",
+    "slug": "mostacero",
+    "nombre": "Mostacero",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Mostacero plástico.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 24"
+    ],
+    "variantes": null,
+    "imagen": "/productos/mostacero.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 209
+  },
+  {
+    "id": "vertedor-duo",
+    "slug": "vertedor-duo",
+    "nombre": "Vertedor Dúo",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Vertedor plástico para cocina.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/vertedor-duo.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 210
+  },
+  {
+    "id": "vertedor-duo-chico",
+    "slug": "vertedor-duo-chico",
+    "nombre": "Vertedor Dúo chico",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Vertedor plástico para cocina.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/vertedor-duo-chico.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 211
+  },
+  {
+    "id": "cubetera",
+    "slug": "cubetera",
+    "nombre": "Cubetera",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Cubetera para hielo.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 200"
+    ],
+    "variantes": null,
+    "imagen": "/productos/cubetera.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 212
+  },
+  {
+    "id": "dispenser-de-detergente",
+    "slug": "dispenser-de-detergente",
+    "nombre": "Dispenser de detergente",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Dispenser de detergente para la bacha de cocina.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 18"
+    ],
+    "variantes": null,
+    "imagen": "/productos/dispenser-de-detergente.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 213
+  },
+  {
+    "id": "vaso-plastico",
+    "slug": "vaso-plastico",
+    "nombre": "Vaso plástico",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Vaso plástico.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 36"
+    ],
+    "variantes": null,
+    "imagen": "/productos/vaso-plastico.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 214
+  },
+  {
+    "id": "tabla-pizzera",
+    "slug": "tabla-pizzera",
+    "nombre": "Tabla pizzera",
+    "categoria": "bazar",
+    "subcategoria": "cocina-y-mesa",
+    "descripcion": "Tabla pizzera.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 28"
+    ],
+    "variantes": null,
+    "imagen": "/productos/tabla-pizzera.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 215
+  },
+  {
+    "id": "dispenser-de-jabon-de-pared",
+    "slug": "dispenser-de-jabon-de-pared",
+    "nombre": "Dispenser de jabón de pared",
+    "categoria": "bazar",
+    "subcategoria": "bano-y-hogar",
+    "descripcion": "Dispenser de jabón líquido para pared.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 6"
+    ],
+    "variantes": null,
+    "imagen": "/productos/dispenser-de-jabon-de-pared.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 216
+  },
+  {
+    "id": "canasto-chico-1-25-l",
+    "slug": "canasto-chico-1-25-l",
+    "nombre": "Canasto chico 1,25 L",
+    "categoria": "bazar",
+    "subcategoria": "bano-y-hogar",
+    "descripcion": "Canasto organizador plástico.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/canasto-chico-1-25-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 217
+  },
+  {
+    "id": "canasto-grande-4-35-l",
+    "slug": "canasto-grande-4-35-l",
+    "nombre": "Canasto grande 4,35 L",
+    "categoria": "bazar",
+    "subcategoria": "bano-y-hogar",
+    "descripcion": "Canasto organizador plástico.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 30"
+    ],
+    "variantes": null,
+    "imagen": "/productos/canasto-grande-4-35-l.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 218
+  },
+  {
+    "id": "posa-jabon-modoplast",
+    "slug": "posa-jabon-modoplast",
+    "nombre": "Posa jabón Modoplast",
+    "categoria": "bazar",
+    "subcategoria": "bano-y-hogar",
+    "descripcion": "Jabonera para baño o bacha.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 28"
+    ],
+    "variantes": null,
+    "imagen": "/productos/posa-jabon-modoplast.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 219
+  },
+  {
+    "id": "posa-jabon-eco",
+    "slug": "posa-jabon-eco",
+    "nombre": "Posa jabón Eco",
+    "categoria": "bazar",
+    "subcategoria": "bano-y-hogar",
+    "descripcion": "Jabonera para baño o bacha.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 28"
+    ],
+    "variantes": null,
+    "imagen": "/productos/posa-jabon-eco.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 220
+  },
+  {
+    "id": "percha-negra",
+    "slug": "percha-negra",
+    "nombre": "Percha negra",
+    "categoria": "bazar",
+    "subcategoria": "bano-y-hogar",
+    "descripcion": "Percha plástica.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 72"
+    ],
+    "variantes": null,
+    "imagen": "/productos/percha-negra.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 221
+  },
+  {
+    "id": "alfombra-de-goma-40x60",
+    "slug": "alfombra-de-goma-40x60",
+    "nombre": "Alfombra de goma 40x60",
+    "categoria": "bazar",
+    "subcategoria": "bano-y-hogar",
+    "descripcion": "Alfombra de goma de 40 x 60 cm.",
+    "presentacion": [
+      "Unidad",
+      "Bulto x 20"
+    ],
+    "variantes": null,
+    "imagen": "/productos/alfombra-de-goma-40x60.webp",
+    "color": null,
+    "envase": null,
+    "disponible": true,
+    "nota": null,
+    "destacado": null,
+    "orden": 222
+  }
+]

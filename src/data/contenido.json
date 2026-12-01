@@ -1,0 +1,388 @@
+{
+  "general": {
+    "barraAviso": "Venta exclusiva a comercios y revendedores",
+    "barraAvisoDetalle": "Merlo y General Rodríguez",
+    "barraAvisoWhatsApp": "Pedidos al {whatsapp}",
+    "lemaLogo": "Mayorista de limpieza",
+    "botonWhatsApp": "Comprar por WhatsApp",
+    "pieEtiqueta": "Venta exclusiva a comercios",
+    "pieUbicacion": "Zona Oeste, Gran Buenos Aires.",
+    "pieLegal": "Precios y pedidos, solo por WhatsApp."
+  },
+  "inicio": {
+    "seo": {
+      "titulo": "Quimicatys · Fábrica de productos de limpieza por mayor en Zona Oeste",
+      "descripcion": "Fábrica de productos de limpieza y distribuidora mayorista en Zona Oeste del GBA: líquidos a granel, artículos de limpieza y bazar. Casa central en General Rodríguez y sucursal en Merlo."
+    },
+    "portada": {
+      "rotulo": "Fábrica y distribuidora · Zona Oeste",
+      "titulo": "Fábrica de productos de limpieza",
+      "tituloDestacado": "por mayor",
+      "texto": "Líquidos de fabricación propia, artículos de limpieza y bazar para comercios y revendedores. Stock permanente y dos locales en General Rodríguez y Merlo.",
+      "botonCatalogo": "Ver el catálogo",
+      "imagen": "/subidas/inicio-portada-imagen-mu1z38yj.jpg"
+    },
+    "accesos": {
+      "rotulo": "Qué ofrecemos",
+      "titulo": "Todo para abastecer tu comercio",
+      "items": [
+        {
+          "titulo": "Líquidos de fabricación propia",
+          "texto": "Jabón para ropa, suavizante, lavandina, concentrados para pisos y más, a granel.",
+          "accion": "Ver líquidos",
+          "href": "/catalogo/liquidos-de-limpieza",
+          "imagen": "/subidas/inicio-accesos-items-0-imagen-mu1zgg8i.jpg",
+          "alt": "Bidones de 5 litros de jabón líquido recién envasados en la fábrica"
+        },
+        {
+          "titulo": "Artículos de limpieza y bazar",
+          "texto": "Escobillones, trapos, esponjas, baldes, herméticos y todo lo que vendés en el rubro.",
+          "accion": "Ver el catálogo",
+          "href": "/catalogo",
+          "imagen": "/subidas/inicio-accesos-items-1-imagen-mu1zr9ps.jpg",
+          "alt": "Estanterías con baldes, trapos y botellas en la casa central de General Rodríguez"
+        },
+        {
+          "titulo": "Dos locales en Zona Oeste",
+          "texto": "Casa central en General Rodríguez y sucursal en Merlo para retirar tu pedido.",
+          "accion": "Ver sucursales",
+          "href": "/#sucursales",
+          "imagen": "/locales/merlo.jpg",
+          "alt": "Frente de la sucursal de Merlo en Azara 902"
+        }
+      ]
+    },
+    "datos": {
+      "items": [
+        {
+          "valor": "Fábrica propia",
+          "detalle": "Líquidos a granel",
+          "icono": "fabrica"
+        },
+        {
+          "valor": "{productos} productos",
+          "detalle": "Líquidos, limpieza y bazar",
+          "icono": "productos"
+        },
+        {
+          "valor": "2 locales",
+          "detalle": "General Rodríguez y Merlo",
+          "icono": "ubicacion"
+        },
+        {
+          "valor": "Venta mayorista",
+          "detalle": "Comercios y revendedores",
+          "icono": "mayorista"
+        }
+      ]
+    },
+    "quienesSomos": {
+      "rotulo": "Quiénes somos",
+      "titulo": "Fabricamos y distribuimos para que tu comercio venda más",
+      "parrafos": [
+        "En Química TyS fabricamos y distribuimos productos de limpieza en Buenos Aires para revendedores y comercios. Ofrecemos calidad constante, precios mayoristas competitivos y stock permanente para garantizar una reposición rápida.",
+        "Abastecemos a almacenes, autoservicios, limpiezas, emprendedores y empresas de limpieza de Zona Oeste, que encuentran en un solo proveedor lo que venden todos los días."
+      ],
+      "puntos": [
+        "Venta exclusivamente mayorista",
+        "Stock permanente",
+        "Retiro en local o envío a zonas cercanas",
+        "Atención directa por WhatsApp"
+      ]
+    },
+    "categorias": {
+      "rotulo": "Catálogo",
+      "titulo": "Nuestras categorías",
+      "descripcion": "{productos} productos para recorrer antes de hacer tu pedido.",
+      "boton": "Ver el catálogo completo"
+    },
+    "comoComprar": {
+      "rotulo": "Cómo comprar",
+      "titulo": "Tu pedido en tres pasos",
+      "pasos": [
+        {
+          "titulo": "Mirá el catálogo",
+          "texto": "Recorré los {productos} productos por categoría y anotá lo que te interesa."
+        },
+        {
+          "titulo": "Escribinos por WhatsApp",
+          "texto": "Te pasamos la lista de precios mayorista y la disponibilidad del momento."
+        },
+        {
+          "titulo": "Coordinamos la entrega",
+          "texto": "Retirás en General Rodríguez o Merlo, o te lo enviamos a zonas cercanas."
+        }
+      ],
+      "enlace": "Condiciones y preguntas frecuentes"
+    },
+    "porQue": {
+      "rotulo": "Por qué elegirnos",
+      "titulo": "Un proveedor preparado para acompañar tu crecimiento",
+      "items": [
+        {
+          "titulo": "Stock permanente",
+          "texto": "Reposición rápida para que tu comercio no se quede sin mercadería.",
+          "icono": "stock"
+        },
+        {
+          "titulo": "Calidad constante",
+          "texto": "Las mismas fórmulas en cada producción, para que tus clientes vuelvan.",
+          "icono": "calidad"
+        },
+        {
+          "titulo": "Precios competitivos",
+          "texto": "Fabricamos y compramos en volumen: el margen queda de tu lado.",
+          "icono": "precio"
+        },
+        {
+          "titulo": "Alta rotación",
+          "texto": "Lo que más se vende en almacenes, autoservicios y limpiezas.",
+          "icono": "rotacion"
+        },
+        {
+          "titulo": "Para cualquier volumen",
+          "texto": "Abastecemos desde pequeños revendedores hasta clientes de gran volumen.",
+          "icono": "volumen"
+        },
+        {
+          "titulo": "Retiro o envío",
+          "texto": "Retirás en nuestros locales o te lo enviamos a zonas cercanas.",
+          "icono": "envio"
+        }
+      ]
+    },
+    "mision": {
+      "rotulo": "Nuestra misión",
+      "titulo": "Impulsar el crecimiento de emprendedores, revendedores y empresas de limpieza",
+      "texto": "Fabricamos y distribuimos productos de limpieza confiables, accesibles y rentables, con stock permanente y una estructura preparada para abastecer desde pequeños revendedores hasta clientes de gran volumen. Queremos ser el proveedor estratégico de nuestros clientes: una oportunidad real de crecimiento comercial sostenible."
+    },
+    "sucursales": {
+      "rotulo": "Nuestras sucursales",
+      "titulo": "Dos locales en Zona Oeste",
+      "descripcion": "Pasá a ver el surtido en persona o a retirar tu pedido, que coordinamos antes por WhatsApp."
+    },
+    "cierre": {
+      "titulo": "¿Tenés un comercio? Hacé tu pedido por WhatsApp",
+      "texto": "Escribinos y te pasamos la lista de precios mayorista, la disponibilidad y cómo coordinar la entrega o el retiro en el local."
+    }
+  },
+  "catalogo": {
+    "seo": {
+      "titulo": "Catálogo mayorista de artículos de limpieza, líquidos y bazar",
+      "descripcion": "Catálogo completo de Quimicatys: líquidos de limpieza a granel, escobillones, trapos, esponjas, baldes, herméticos y bazar por mayor. Precios por WhatsApp."
+    },
+    "cabecera": {
+      "titulo": "Catálogo mayorista",
+      "descripcion": "{productos} productos en un solo lugar, ordenados por categoría. No publicamos precios: te los pasamos por WhatsApp junto con la disponibilidad."
+    },
+    "ventajas": [
+      {
+        "titulo": "Precios mayoristas por WhatsApp",
+        "detalle": "Te pasamos la lista y la disponibilidad al instante.",
+        "icono": "chat"
+      },
+      {
+        "titulo": "Venta por unidad y por bulto",
+        "detalle": "Y líquidos a granel (bidones de 20L, 5L, 1L, 1/4)",
+        "icono": "caja"
+      },
+      {
+        "titulo": "Retiro en dos locales",
+        "detalle": "Merlo y General Rodríguez.",
+        "icono": "ubicacion"
+      }
+    ],
+    "cierre": {
+      "titulo": "¿Ya elegiste? Pedí los precios por WhatsApp",
+      "texto": "Mandanos el mensaje y contanos qué productos te interesan. Te respondemos con precios mayoristas, disponibilidad y cómo coordinar la entrega o el retiro."
+    },
+    "buscador": {
+      "titulo": "Buscar productos",
+      "descripcion": "Escribí el nombre, la marca o para qué lo usás. Los resultados aparecen mientras escribís."
+    }
+  },
+  "comoComprar": {
+    "seo": {
+      "titulo": "Cómo comprar por mayor",
+      "descripcion": "Cómo hacer tu pedido mayorista en Quimicatys: mirás el catálogo, nos escribís por WhatsApp y coordinamos precio, pago y entrega o retiro en General Rodríguez o Merlo."
+    },
+    "cabecera": {
+      "titulo": "Cómo comprar",
+      "descripcion": "Todo el pedido se resuelve por WhatsApp: mirás el catálogo, nos escribís y coordinamos precio, pago y entrega."
+    },
+    "pasos": {
+      "rotulo": "Paso a paso",
+      "titulo": "Tu pedido en tres pasos",
+      "enlaceCatalogo": "Ir al catálogo",
+      "items": [
+        {
+          "titulo": "Mirá el catálogo",
+          "texto": "Recorré los {productos} productos por categoría o usá el buscador. No publicamos precios porque cambian seguido: preferimos pasarte la lista actualizada.",
+          "puntos": [
+            "Anotá los productos que te interesan y las cantidades aproximadas.",
+            "Si buscás algo que no ves, preguntanos: trabajamos más artículos de los que están publicados."
+          ]
+        },
+        {
+          "titulo": "Escribinos por WhatsApp",
+          "texto": "Tocá cualquier botón de WhatsApp del sitio: se abre el chat con un mensaje listo para enviar.",
+          "puntos": [
+            "Contanos qué tipo de comercio tenés y qué productos buscás.",
+            "Te pasamos la lista de precios mayorista y la disponibilidad.",
+            "Armamos tu pedido y te enviamos el presupuesto."
+          ]
+        },
+        {
+          "titulo": "Coordinamos pago y entrega",
+          "texto": "Con el pedido confirmado, elegís cómo recibirlo.",
+          "puntos": [
+            "Retiro en General Rodríguez o Merlo, en el horario del local.",
+            "Envío a zonas cercanas: te decimos qué día pasamos y te avisamos el horario un día antes.",
+            "Pagás en efectivo o por Mercado Pago."
+          ]
+        }
+      ]
+    },
+    "condiciones": {
+      "rotulo": "Condiciones",
+      "titulo": "Lo que conviene saber antes de pedir",
+      "items": [
+        {
+          "titulo": "Venta mayorista",
+          "texto": "Vendemos a comercios, revendedores y empresas. Hay compra mínima: te la confirmamos por WhatsApp.",
+          "icono": "mayorista"
+        },
+        {
+          "titulo": "Efectivo o Mercado Pago",
+          "texto": "Los precios de la lista mayorista son en efectivo. También aceptamos Mercado Pago.",
+          "icono": "efectivo"
+        },
+        {
+          "titulo": "Traé tu envase",
+          "texto": "Los líquidos se venden a granel por litro. Si traés tu envase, te ahorrás su costo.",
+          "icono": "envase"
+        },
+        {
+          "titulo": "Envíos por zona",
+          "texto": "Repartimos en zonas cercanas con días fijos por zona. Te avisamos el horario un día antes.",
+          "icono": "envio"
+        }
+      ]
+    },
+    "preguntas": {
+      "rotulo": "Preguntas frecuentes",
+      "titulo": "Dudas habituales",
+      "descripcion": "¿No encontrás tu respuesta? Escribinos y te ayudamos.",
+      "items": [
+        {
+          "pregunta": "¿Venden a consumidor final?",
+          "respuesta": "No. Somos mayoristas: vendemos a comercios, revendedores, emprendedores y empresas de limpieza."
+        },
+        {
+          "pregunta": "¿Por qué no hay precios en la página?",
+          "respuesta": "Porque se actualizan seguido. Por WhatsApp te pasamos la lista mayorista vigente, junto con la disponibilidad del momento."
+        },
+        {
+          "pregunta": "¿Hay compra mínima?",
+          "respuesta": "Sí. Como el monto puede cambiar, te lo confirmamos por WhatsApp cuando te pasamos la lista de precios."
+        },
+        {
+          "pregunta": "¿Hacen envíos?",
+          "respuesta": "Sí, a zonas cercanas a General Rodríguez y Merlo. Organizamos los repartos por zona: te decimos qué día pasamos por la tuya y te avisamos el horario con un día de anticipación."
+        },
+        {
+          "pregunta": "¿Cómo se pagan los pedidos?",
+          "respuesta": "En efectivo o por Mercado Pago. Los precios de la lista mayorista son en efectivo."
+        },
+        {
+          "pregunta": "¿Puedo llevar mi propio envase?",
+          "respuesta": "Sí. Los líquidos se venden a granel por litro y, si traés tu envase, te ahorrás el costo del nuestro. Tenemos envases de 1/4 L, 1 L, 5 L y 20 L."
+        },
+        {
+          "pregunta": "¿Dónde retiro mi pedido?",
+          "respuesta": "En nuestra casa central de General Rodríguez (Ruta 24 1256) o en la sucursal de Merlo (Azara 902), dentro del horario de cada local."
+        }
+      ]
+    }
+  },
+  "nosotros": {
+    "seo": {
+      "titulo": "Nosotros · Fábrica y mayorista de limpieza en Zona Oeste",
+      "descripcion": "Química TyS: fábrica de productos de limpieza y distribuidora mayorista con casa central en General Rodríguez y sucursal en Merlo. Conocé quiénes somos y nuestra misión."
+    },
+    "cabecera": {
+      "titulo": "Nosotros",
+      "descripcion": "Química TyS es una fábrica de productos de limpieza y distribuidora mayorista, con casa central en General Rodríguez y sucursal en Merlo."
+    },
+    "intro": {
+      "rotulo": "Quiénes somos",
+      "titulo": "Una fábrica pensada para el que revende",
+      "parrafos": [
+        "Fabricamos nuestra propia línea de líquidos de limpieza —jabón para ropa, suavizante, detergente, lavandina, concentrados para pisos y productos para autos y piletas— y distribuimos artículos de limpieza y bazar comprados en volumen.",
+        "Vendemos exclusivamente por mayor a almacenes, autoservicios, limpiezas, emprendedores y empresas de limpieza de Zona Oeste, con atención directa por WhatsApp y dos locales para retirar los pedidos."
+      ]
+    },
+    "fotos": [
+      {
+        "imagen": "/subidas/nosotros-fotos-0-imagen-mu1zkugo.jpg",
+        "alt": "Interior de la casa central en General Rodríguez, con estanterías de baldes, trapos y botellas",
+        "titulo": "Casa central",
+        "detalle": "General Rodríguez"
+      },
+      {
+        "imagen": "/presentacion/bidones-jabon.jpg",
+        "alt": "Bidones de 5 litros de jabón líquido de fabricación propia",
+        "titulo": "Fabricación propia",
+        "detalle": "Líquidos a granel"
+      },
+      {
+        "imagen": "/locales/merlo.jpg",
+        "alt": "Frente de la sucursal de Merlo en Azara 902",
+        "titulo": "Sucursal",
+        "detalle": "Merlo"
+      }
+    ],
+    "rumbo": {
+      "rotulo": "Hacia dónde vamos",
+      "titulo": "Queremos ser el proveedor de referencia de la zona",
+      "items": [
+        {
+          "titulo": "Más surtido, directo de fábrica",
+          "texto": "Seguimos sumando artículos y comprando en volumen directo a los fabricantes para sostener precios mayoristas reales."
+        },
+        {
+          "titulo": "Fórmulas cada vez más parejas",
+          "texto": "Trabajamos para que cada producción de nuestros líquidos salga igual a la anterior, con fórmulas probadas y controladas."
+        },
+        {
+          "titulo": "Más cerca de cada cliente",
+          "texto": "Repartos por zona con días y horarios estables, y respuestas más rápidas por WhatsApp."
+        }
+      ]
+    },
+    "sucursales": {
+      "rotulo": "Nuestras sucursales",
+      "titulo": "Dónde encontrarnos"
+    }
+  },
+  "contacto": {
+    "seo": {
+      "titulo": "Contacto · WhatsApp, teléfono y locales",
+      "descripcion": "Contactá a Quimicatys: WhatsApp {whatsapp}, email, Instagram y locales en General Rodríguez y Merlo."
+    },
+    "cabecera": {
+      "titulo": "Contacto",
+      "descripcion": "Pedidos, precios y consultas, por WhatsApp. También podés escribirnos por email o visitarnos en nuestros locales."
+    },
+    "whatsapp": {
+      "rotulo": "Pedidos y precios",
+      "titulo": "WhatsApp mayorista",
+      "texto": "Es la forma más rápida de comprar: te respondemos con la lista de precios mayorista, la disponibilidad y cómo coordinar la entrega o el retiro."
+    },
+    "otrosCanales": "Otros canales",
+    "locales": {
+      "titulo": "Nuestros locales",
+      "descripcion": "Casa central en General Rodríguez y sucursal en Merlo. Domingos cerrado."
+    }
+  }
+}

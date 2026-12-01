@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "liquidos-de-limpieza",
+    "nombre": "Líquidos de limpieza",
+    "resumen": "Fabricación propia, a granel",
+    "descripcion": "Productos de limpieza líquidos de fabricación propia, vendidos a granel por litro. Envases de 1/4 L, 1 L, 5 L y 20 L, o traé tu propio envase.",
+    "portada": "jabon-liquido-para-ropa-premium",
+    "subcategorias": [
+      {
+        "slug": "lavado-de-ropa",
+        "nombre": "Lavado de ropa"
+      },
+      {
+        "slug": "limpieza-general",
+        "nombre": "Limpieza general"
+      },
+      {
+        "slug": "pisos",
+        "nombre": "Pisos"
+      },
+      {
+        "slug": "automotor",
+        "nombre": "Automotor"
+      },
+      {
+        "slug": "piletas",
+        "nombre": "Piletas"
+      }
+    ]
+  },
+  {
+    "slug": "escobillones-y-cepillos",
+    "nombre": "Escobillones y cepillos",
+    "resumen": "Escobillones, cepillos, escobillas y cabos",
+    "descripcion": "Escobillones para interiores, cepillos de mano y de piso, escobillas sanitarias, cabos de madera y plumeros.",
+    "portada": "escobillon-zonda",
+    "subcategorias": [
+      {
+        "slug": "escobillones",
+        "nombre": "Escobillones"
+      },
+      {
+        "slug": "cepillos",
+        "nombre": "Cepillos"
+      },
+      {
+        "slug": "escobillas-sanitarias",
+        "nombre": "Escobillas sanitarias"
+      },
+      {
+        "slug": "cabos-y-plumeros",
+        "nombre": "Cabos y plumeros"
+      }
+    ]
+  },
+  {
+    "slug": "secadores-sopapas-y-limpiavidrios",
+    "nombre": "Secadores, sopapas y limpiavidrios",
+    "resumen": "Secadores, mopas, sopapas y limpiavidrios",
+    "descripcion": "Secadores de goma simple y doble, mopas, sopapas para destapar y limpiavidrios con goma.",
+    "portada": "secador-de-goma-roja",
+    "subcategorias": [
+      {
+        "slug": "secadores-y-mopas",
+        "nombre": "Secadores y mopas"
+      },
+      {
+        "slug": "sopapas",
+        "nombre": "Sopapas"
+      },
+      {
+        "slug": "limpiavidrios",
+        "nombre": "Limpiavidrios"
+      }
+    ]
+  },
+  {
+    "slug": "trapos-rejillas-y-panos",
+    "nombre": "Trapos, rejillas y paños",
+    "resumen": "Trapos de piso, rejillas, paños y franelas",
+    "descripcion": "Trapos de piso, rejillas de cocina y de auto, paños amarillos y de microfibra, repasadores y franelas.",
+    "portada": "trapo-de-piso-julieta",
+    "subcategorias": [
+      {
+        "slug": "trapos-de-piso",
+        "nombre": "Trapos de piso"
+      },
+      {
+        "slug": "rejillas",
+        "nombre": "Rejillas"
+      },
+      {
+        "slug": "panos-y-repasadores",
+        "nombre": "Paños y repasadores"
+      }
+    ]
+  },
+  {
+    "slug": "esponjas",
+    "nombre": "Esponjas",
+    "resumen": "Multiuso, salvauñas y de acero",
+    "descripcion": "Esponjas multiuso, salvauñas y de acero de Flexol, Go!, Asapractic y más.",
+    "portada": "esponja-multiuso-tradicional-flexol",
+    "subcategorias": [
+      {
+        "slug": "esponjas-flexol",
+        "nombre": "Esponjas Flexol"
+      },
+      {
+        "slug": "otras-esponjas-y-aceros",
+        "nombre": "Otras esponjas y aceros"
+      }
+    ]
+  },
+  {
+    "slug": "baldes-tachos-y-bolsas",
+    "nombre": "Baldes, tachos y bolsas",
+    "resumen": "Baldes, fuentones, tachos, bolsas y papel",
+    "descripcion": "Baldes, fuentones y palanganas Ecoline y Desesplast, tachos y cestos de residuos, bolsas de residuos y papel higiénico.",
+    "portada": "balde-13-l-ecoline",
+    "subcategorias": [
+      {
+        "slug": "baldes-y-fuentones",
+        "nombre": "Baldes y fuentones"
+      },
+      {
+        "slug": "tachos-y-cestos",
+        "nombre": "Tachos y cestos"
+      },
+      {
+        "slug": "bolsas-y-papel",
+        "nombre": "Bolsas y papel"
+      }
+    ]
+  },
+  {
+    "slug": "palas-embudos-y-varios",
+    "nombre": "Palas, embudos y varios",
+    "resumen": "Palas, barrehojas, embudos, guantes y más",
+    "descripcion": "Palas de residuos, barrehojas, embudos y jarras medidoras, guantes, broches y otros artículos.",
+    "portada": "pala-black-con-cabo-modoplast",
+    "subcategorias": [
+      {
+        "slug": "palas-y-barrehojas",
+        "nombre": "Palas y barrehojas"
+      },
+      {
+        "slug": "embudos-y-medidores",
+        "nombre": "Embudos y medidores"
+      },
+      {
+        "slug": "varios",
+        "nombre": "Varios"
+      }
+    ]
+  },
+  {
+    "slug": "bazar",
+    "nombre": "Bazar",
+    "resumen": "Herméticos, cocina y hogar",
+    "descripcion": "Plásticos para cocina y hogar: herméticos, tablas de picar, escurridores, canastos, posa jabones y dispensers.",
+    "portada": "hermetico-rectangular-bari-3-5-l",
+    "subcategorias": [
+      {
+        "slug": "hermeticos",
+        "nombre": "Herméticos"
+      },
+      {
+        "slug": "cocina-y-mesa",
+        "nombre": "Cocina y mesa"
+      },
+      {
+        "slug": "bano-y-hogar",
+        "nombre": "Baño y hogar"
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "colores": {
+    "celeste": "#0B9ADE",
+    "azul": "#023C58",
+    "azulHondo": "#01324A",
+    "celesteClaro": "#8ED3F4",
+    "bruma": "#D0E5EF",
+    "brumaSuave": "#EAF3F7",
+    "tinta": "#16232C",
+    "tintaSuave": "#475C69",
+    "linea": "#C5DCE7"
+  },
+  "tipografia": {
+    "tituloPortadaMax": 4.3,
+    "tituloPortadaMin": 2.55,
+    "tituloSeccionMax": 3.1,
+    "tituloSeccionMin": 1.95,
+    "textoBase": 17
+  },
+  "espacios": {
+    "seccionEscritorio": 80,
+    "seccionCelular": 64,
+    "anchoMaximo": 1152,
+    "radioTarjetas": 16,
+    "radioBotones": 12
+  },
+  "efectos": {
+    "sombraTarjetas": true,
+    "fotosZoomAlPasar": true
+  }
+}

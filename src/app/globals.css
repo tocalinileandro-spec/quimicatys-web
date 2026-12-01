@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-titulos: var(--font-bricolage), "Arial Narrow", system-ui, sans-serif;
+  --font-sans: var(--font-atkinson), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@theme {
+  /* Paleta de marca */
+  --color-celeste: #0b9ade;
+  --color-azul: #023c58;
+  --color-azul-hondo: #01324a;
+  --color-celeste-claro: #8ed3f4;
+  --color-bruma: #d0e5ef;
+  --color-bruma-suave: #eaf3f7;
+  --color-tinta: #16232c;
+  --color-tinta-suave: #475c69;
+  --color-linea: #c5dce7;
+
+  /* Escala tipográfica de títulos */
+  --text-display: clamp(2.55rem, 7.2vw, 4.3rem);
+  --text-display--line-height: 0.96;
+  --text-display--letter-spacing: -0.035em;
+  --text-titulo: clamp(1.95rem, 4.8vw, 3.1rem);
+  --text-titulo--line-height: 1.02;
+  --text-titulo--letter-spacing: -0.028em;
+}
+
+@layer base {
+  body {
+    background: #ffffff;
+    color: var(--color-tinta);
+    font-family: var(--font-sans);
+    font-size: var(--texto-base, 1.0625rem);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: var(--color-celeste-claro);
+    color: var(--color-azul);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-celeste);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
